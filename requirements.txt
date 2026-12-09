@@ -1,0 +1,17 @@
+
+fastapi==0.165.0
+uvicorn==0.54.0
+spacy==3.8.18
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.15.3
+scikit-learn==1.9.1
+matplotlib==3.11.2
+nltk==3.10.4
+langdetect==1.0.9
+python-multipart==0.0.34
+sentence-transformers==3.4.1
+transformers==4.48.3
+torch==2.2.2
+
+https://github.com/explosion/spacy-models/releases/download/en_core_web_md-3.8.0/en_core_web_md-3.8.0-py3-none-any.whl

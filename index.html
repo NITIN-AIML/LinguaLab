@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LinguaLab | NLP Workspace</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+    <div class="app-container">
+
+        <aside class="sidebar">
+            <div class="brand">
+                <div class="brand-icon">L</div>
+                <div>
+                    <h2>LinguaLab</h2>
+                    <span>NLP WORKSPACE</span>
+                </div>
+            </div>
+
+            <p class="nav-heading">WORKSPACE</p>
+
+            <nav>
+                <a href="#" class="nav-link active">▦ &nbsp; Overview</a>
+                <a href="#preprocessing" class="nav-link">⌘ &nbsp; Text Preprocessing</a>
+                <a href="#grammar" class="nav-link">文 &nbsp; Grammar Analysis</a>
+                <a href="#corpus" class="nav-link">▤ &nbsp; Corpus Explorer</a>
+                <a href="#similarity" class="nav-link">⇄ &nbsp; Semantic Similarity</a>
+                <a href="#language" class="nav-link">◎ &nbsp; Language Detection</a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <span>PROJECT VERSION</span>
+                <strong>LinguaLab v1.0</strong>
+                <p>Built with Python & spaCy</p>
+            </div>
+        </aside>
+
+        <main class="main-content">
+
+            <header class="topbar">
+                <div>
+                    <span class="breadcrumb">Workspace / Overview</span>
+                    <h1>Natural Language Processing</h1>
+                </div>
+                <div class="status">
+                    <span class="status-dot"></span>
+                    System Online
+                </div>
+            </header>
+
+            <section class="welcome">
+                <div>
+                    <span class="eyebrow">INTELLIGENT TEXT ANALYSIS</span>
+                    <h2>Explore the language of data.</h2>
+                    <p>Analyse, process and understand text using your NLP toolkit.</p>
+                </div>
+                <div class="welcome-symbol">L</div>
+            </section>
+
+            <section class="stats-grid">
+                <div class="stat-card">
+                    <span>AVAILABLE MODULES</span>
+                    <h2>05</h2>
+                    <p>Integrated NLP tools</p>
+                </div>
+                <div class="stat-card">
+                    <span>ANALYSIS ENGINE</span>
+                    <h2>spaCy</h2>
+                    <p>English language model</p>
+                </div>
+                <div class="stat-card">
+                    <span>BACKEND STATUS</span>
+                    <h2 class="online-text">Online</h2>
+                    <p>FastAPI service active</p>
+                </div>
+            </section>
+
+            <section class="workspace-section" id="preprocessing">
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">01 / TEXT INPUT</span>
+                        <h2>Start analysing your text</h2>
+                    </div>
+                    <span class="module-tag">NLP WORKSPACE</span>
+                </div>
+
+                <textarea id="mainText" placeholder="Enter or paste your text here to begin NLP analysis..."></textarea>
+
+                <div class="input-footer">
+                    <span id="wordCount">0 words</span>
+                    <button class="clear-button" onclick="clearText()">Clear text</button>
+                </div>
+
+                <div class="analysis-buttons">
+                    <button onclick="runAnalysis('preprocess')">Preprocess Text</button>
+                    <button onclick="runAnalysis('grammar')">Grammar Analysis</button>
+                    <button onclick="runAnalysis('corpus')">Corpus Analysis</button>
+                    <button onclick="runAnalysis('language')">Detect Language</button>
+                </div>
+
+                <div id="analysisResult" class="result-panel">
+                    <div class="empty-state">
+                        <span>✳</span>
+                        <h3>Your analysis will appear here</h3>
+                        <p>Enter text and select an analysis module to get started.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="workspace-section" id="similarity">
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">02 / SEMANTIC ANALYSIS</span>
+                        <h2>Compare two texts</h2>
+                    </div>
+                    <span class="module-tag">SENTENCE TRANSFORMERS</span>
+                </div>
+
+                <div class="compare-grid">
+                    <textarea id="textOne" placeholder="Enter first document..."></textarea>
+                    <textarea id="textTwo" placeholder="Enter second document..."></textarea>
+                </div>
+
+                <button class="primary-button" onclick="compareTexts()">Compare Similarity</button>
+
+                <div id="similarityResult" class="result-panel">
+                    <p class="muted">Your similarity score will appear here.</p>
+                </div>
+            </section>
+
+            <footer>
+                <span>LinguaLab © 2026</span>
+                <span>Natural Language Processing Toolkit</span>
+            </footer>
+
+        </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="/static/app.js"></script>
+</body>
+</html>
